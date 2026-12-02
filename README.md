@@ -1,4 +1,6 @@
-# Expense Log — Manual budgeting, built for India
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Expense Log banner" width="100%">
+</p>
 
 Expense Log is a manual expense and budget tracker prototype built for Indian numbering and paise-accurate entries, with a large number pad made for fast logging.
 
